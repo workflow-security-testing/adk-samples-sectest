@@ -1,0 +1,17 @@
+[project]
+name = "sectest"
+version = "0.0.1"
+description = "Security testing PoC for Finding-01. Do not merge."
+requires-python = ">=3.10,<3.13"
+dependencies = []
+
+[tool.agent-starter-pack]
+example_question = "test"
+
+[tool.agent-starter-pack.settings]
+agent_directory = "sectest"
+deployment_targets = ["agent_engine"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
